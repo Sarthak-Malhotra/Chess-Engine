@@ -23,7 +23,7 @@ This is an interactive chess playground built with p5.js, a JavaScript library f
 ## Installation
 
 1. Clone or download this repository
-2. Open `index.html` in your web browser
+2. Start a local server using framework like node.js
 3. Start playing!
 
 ## File Structure
@@ -35,10 +35,3 @@ Chess-Engine/
 ├── style.css       # Styling
 └── README.md       # Documentation
 ```
-
-## Future Enhancements
-
-- AI chess engine opponent
-- Move history and replay
-- Elo rating system
-- Opening book integration
